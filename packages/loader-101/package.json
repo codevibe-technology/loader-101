@@ -1,0 +1,142 @@
+{
+  "name": "loader-101",
+  "version": "0.0.0",
+  "description": "101 original loading animations in CSS, SVG and canvas. Configurable, accessible, SSR-safe, tree-shakeable, with React and Web Component adapters.",
+  "keywords": [
+    "loader",
+    "loading",
+    "spinner",
+    "loading animation",
+    "css loader",
+    "svg loader",
+    "canvas",
+    "react",
+    "web components",
+    "custom element",
+    "accessibility",
+    "prefers-reduced-motion",
+    "nextjs"
+  ],
+  "license": "MIT-0",
+  "author": "Codevibe Technology <hello@codevibe.in> (https://codevibe.in)",
+  "homepage": "https://codevibe.in/tools/loader-101?utm_source=github&utm_medium=package&utm_campaign=loader-101",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codevibe-technology/loader-101.git",
+    "directory": "packages/loader-101"
+  },
+  "bugs": "https://github.com/codevibe-technology/loader-101/issues",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./loaders": {
+      "import": {
+        "types": "./dist/loaders/index.d.ts",
+        "default": "./dist/loaders/index.js"
+      },
+      "require": {
+        "types": "./dist/loaders/index.d.cts",
+        "default": "./dist/loaders/index.cjs"
+      }
+    },
+    "./loaders/*": {
+      "import": {
+        "types": "./dist/loaders/*.d.ts",
+        "default": "./dist/loaders/*.js"
+      },
+      "require": {
+        "types": "./dist/loaders/*.d.cts",
+        "default": "./dist/loaders/*.cjs"
+      }
+    },
+    "./catalog": {
+      "import": {
+        "types": "./dist/catalog.d.ts",
+        "default": "./dist/catalog.js"
+      },
+      "require": {
+        "types": "./dist/catalog.d.cts",
+        "default": "./dist/catalog.cjs"
+      }
+    },
+    "./react": {
+      "import": {
+        "types": "./dist/react/index.d.ts",
+        "default": "./dist/react/index.js"
+      },
+      "require": {
+        "types": "./dist/react/index.d.cts",
+        "default": "./dist/react/index.cjs"
+      }
+    },
+    "./element": {
+      "import": {
+        "types": "./dist/element/index.d.ts",
+        "default": "./dist/element/index.js"
+      },
+      "require": {
+        "types": "./dist/element/index.d.cts",
+        "default": "./dist/element/index.cjs"
+      }
+    },
+    "./static/*": "./dist/static/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node scripts/clean.mjs && tsup && node scripts/build-static.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.config.json",
+    "size": "size-limit",
+    "check:package": "publint --strict && attw --pack . --profile node16",
+    "prepack": "node ../../scripts/readme-utm.mjs npm",
+    "postpack": "node ../../scripts/readme-utm.mjs restore"
+  },
+  "peerDependencies": {
+    "react": ">=18.2"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "0.18.5",
+    "@size-limit/preset-small-lib": "14.3.0",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "jsdom": "31.0.1",
+    "publint": "0.3.25",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "size-limit": "14.3.0",
+    "tsup": "9.0.0",
+    "vitest": "5.1.2"
+  }
+}

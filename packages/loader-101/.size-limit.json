@@ -1,0 +1,39 @@
+[
+  {
+    "name": "core: renderLoader + mountLoader",
+    "path": "dist/index.js",
+    "import": "{ renderLoader, mountLoader }",
+    "limit": "1.5 kB"
+  },
+  {
+    "name": "one CSS loader (Truchet)",
+    "path": "dist/loaders/truchet.js",
+    "import": "{ truchet }",
+    "limit": "1.5 kB"
+  },
+  {
+    "name": "one SVG loader (Orrery)",
+    "path": "dist/loaders/orrery.js",
+    "import": "{ orrery }",
+    "limit": "2 kB"
+  },
+  {
+    "name": "one canvas loader (Branch)",
+    "path": "dist/loaders/branch.js",
+    "import": "{ branch }",
+    "limit": "2.5 kB"
+  },
+  {
+    "name": "React adapter",
+    "path": "dist/react/index.js",
+    "import": "{ Loader }",
+    "ignore": ["react", "react-dom"],
+    "limit": "1.5 kB"
+  },
+  {
+    "name": "Web Component adapter",
+    "path": "dist/element/index.js",
+    "import": "{ defineLoaderElement }",
+    "limit": "1.5 kB"
+  }
+]

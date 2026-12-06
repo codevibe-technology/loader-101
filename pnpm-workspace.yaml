@@ -1,0 +1,10 @@
+packages:
+  - packages/*
+  - examples/*
+
+# Exact versions, like Codevibe's other libraries: upgrades happen on purpose (Dependabot PRs).
+savePrefix: ''
+
+# pnpm 10 blocks install scripts by default; esbuild (used by tsup and Vite) needs its own.
+onlyBuiltDependencies:
+  - esbuild

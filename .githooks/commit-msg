@@ -1,0 +1,4 @@
+#!/bin/sh
+# Rejects commit messages that credit an AI tool (see CONTRIBUTING.md).
+# Enabled by `pnpm install` (the prepare script sets core.hooksPath to .githooks).
+exec node scripts/check-attribution.mjs --message "$1"

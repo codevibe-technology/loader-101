@@ -1,0 +1,9 @@
+# <type>(<scope>): <summary in the imperative, max 72 characters>
+#
+# Types: feat fix docs style refactor perf test build ci chore revert
+# Scopes: core loaders react element catalog static playground deps
+# Example: feat(loaders): port Sundial
+#
+# Body: what changed and why (not how). Wrap at 72 characters.
+#
+# Footer: Fixes #123, or BREAKING CHANGE: <what breaks and how to migrate>

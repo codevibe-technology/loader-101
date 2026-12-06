@@ -1,0 +1,38 @@
+{
+  "name": "loader-101-monorepo",
+  "private": true,
+  "description": "Loader 101: 101 original loading animations in CSS, SVG and canvas, as a configurable library for any framework.",
+  "license": "MIT-0",
+  "packageManager": "pnpm@10.34.9",
+  "engines": {
+    "node": ">=22"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "pnpm --filter loader-101 run build",
+    "build:playground": "pnpm --filter playground run build",
+    "dev": "pnpm --filter playground run dev",
+    "test": "pnpm -r run test",
+    "typecheck": "pnpm -r run typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "size": "pnpm --filter loader-101 run size",
+    "check:package": "pnpm --filter loader-101 run check:package",
+    "changeset": "changeset",
+    "version-packages": "changeset version && pnpm install --lockfile-only",
+    "release": "pnpm build && changeset publish",
+    "check:attribution": "node scripts/check-attribution.mjs",
+    "prepare": "git config core.hooksPath .githooks || true"
+  },
+  "devDependencies": {
+    "@changesets/cli": "3.1.0",
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.15.0",
+    "prettier": "3.10.2",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  }
+}
